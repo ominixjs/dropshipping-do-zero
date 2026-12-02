@@ -556,6 +556,9 @@ section[id] { scroll-margin-top: 84px; }
   justify-content: center;
   width: 34px;
   height: 34px;
+  /* centralização óptica: caixa de linha = caixa do glifo,
+     sem o leading herdado do corpo que desloca o dígito */
+  line-height: 1;
   background: var(--grad-terra);
   color: #fff;
   font-family: var(--serif);
