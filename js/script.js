@@ -3,7 +3,9 @@
    ============================================================
 
    CONFIGURAÇÃO — LINK DE COMPRA (checkout Kiwify)
-   Para trocar o destino dos botões, edite a linha abaixo.
+   Para trocar o destino dos botões, edite a linha abaixo E os
+   href dos anchors com data-compra no index.html (que já trazem
+   o checkout direto, para o botão funcionar mesmo sem JS).
    ============================================================ */
 
 const LINK_COMPRA = "https://pay.kiwify.com.br/mC7S4K5";

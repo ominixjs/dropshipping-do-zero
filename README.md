@@ -21,10 +21,16 @@ assets/           → logo.svg e favicon.svg
 
 ## Como configurar o link de compra
 
-Edite a primeira constante do arquivo `js/script.js`:
+O checkout aparece em dois lugares, mantidos em sincronia:
+
+1. `index.html` — o `href` dos três anchors com `data-compra`
+   (garante que o botão funcione mesmo com JavaScript desativado)
+2. `js/script.js` — a constante `LINK_COMPRA` (controla abrir em nova aba
+   e fica como ponto central de configuração)
 
 ```js
-const LINK_COMPRA = "https://SEU-LINK-DE-COMPRA.aqui";
+const LINK_COMPRA = "https://pay.kiwify.com.br/SEU-CHECKOUT";
 ```
 
-Todos os botões de compra atualizam automaticamente.
+Os assets são referenciados com versão (`?v=...`) para evitar cache
+cruzado de HTML antigo com CSS/JS novo após republicações.
