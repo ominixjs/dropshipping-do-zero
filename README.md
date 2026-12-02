@@ -1,6 +1,6 @@
 # Landing Page — Dropshipping do Zero
 
-Landing page estática do curso **Dropshipping do zero** (versão 1.5, dezembro de 2026),
+Landing page estática do curso **Dropshipping do zero** (versão 1.7, dezembro de 2026),
 de Carlos Alexandre da Paixão.
 
 🌐 **Site no ar:** https://ominixjs.github.io/landingpage-dropshipping-do-zero/
