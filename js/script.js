@@ -2,17 +2,11 @@
    Dropshipping do zero — scripts da landing page
    ============================================================
 
-   ★★★  CONFIGURAÇÃO — LINK DE COMPRA  ★★★
-
-   SUBSTITUA a linha abaixo pelo link da sua página de compra.
-   Exemplo:
-     const LINK_COMPRA = "https://pay.exemplo.com/dropshipping-do-zero";
-
-   Enquanto o valor continuar com "coloque-aqui", os botões
-   mostram um aviso em vez de navegar (e nada quebra).
+   CONFIGURAÇÃO — LINK DE COMPRA (checkout Kiwify)
+   Para trocar o destino dos botões, edite a linha abaixo.
    ============================================================ */
 
-const LINK_COMPRA = "https://coloque-aqui-seu-link-de-compra.com";
+const LINK_COMPRA = "https://pay.kiwify.com.br/vj7zDrp";
 
 const linkCompraConfigurado = () => !LINK_COMPRA.includes("coloque-aqui");
 
