@@ -1002,6 +1002,32 @@ section[id] { scroll-margin-top: 84px; }
   margin: 1.1rem auto 2.1rem;
 }
 
+.cta-cupom {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 1.3rem;
+  padding: 0.6rem 1.1rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: rgba(243, 238, 230, 0.88);
+  background: rgba(243, 238, 230, 0.06);
+  border: 1px dashed rgba(243, 238, 230, 0.4);
+  border-radius: var(--raio-sm);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.cta-cupom:hover {
+  border-color: var(--terracota-claro);
+  background: rgba(196, 92, 38, 0.14);
+}
+
+.cta-cupom strong {
+  color: var(--terracota-claro);
+  letter-spacing: 0.06em;
+}
+
 .cta-assinatura {
   margin-top: 1.5rem;
   font-size: 0.84rem;

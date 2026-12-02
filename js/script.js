@@ -6,7 +6,7 @@
    Para trocar o destino dos botões, edite a linha abaixo.
    ============================================================ */
 
-const LINK_COMPRA = "https://pay.kiwify.com.br/vj7zDrp";
+const LINK_COMPRA = "https://pay.kiwify.com.br/mC7S4K5";
 
 const linkCompraConfigurado = () => !LINK_COMPRA.includes("coloque-aqui");
 
@@ -38,6 +38,21 @@ document.querySelectorAll("[data-compra]").forEach((botao) => {
     });
   }
 });
+
+/* ---------- cupom de desconto: copiar com um clique ---------- */
+
+const cupomBtn = document.getElementById("cupomBtn");
+
+if (cupomBtn) {
+  cupomBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText("DROPSHIPPING");
+      mostrarAviso("Cupom DROPSHIPPING copiado — cole-o no checkout da Kiwify para 20% de desconto.");
+    } catch {
+      mostrarAviso("Cupom DROPSHIPPING: 20% de desconto no checkout da Kiwify.");
+    }
+  });
+}
 
 /* ---------- cabeçalho: sombra ao rolar ---------- */
 
